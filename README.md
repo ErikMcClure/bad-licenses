@@ -214,3 +214,7 @@ UNOFFICIAL LEGAL ADVICE: Don't use these. Like, ever.
 - **[BEER-WARE](BEER-WARE)**
 
   You can do what you want, but when you meet the author, you have to buy them a beer.
+
+- **[Song-Song License (S-SL)](song-song-license.md)**
+
+  An MIT-style license requiring commercial users to compose, publish, and link an original 5-second piece of music—strictly defined via acoustic physics and Japanese copyright law—within 10 characters of the attribution, or else the author must perform the "Duck Dance."
